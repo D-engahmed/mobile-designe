@@ -1,0 +1,7 @@
+{
+  "name": "HealU: Smart Healthcare Platform",
+  "description": "A comprehensive healthcare platform that connects patients with doctors, provides an AI-powered medical chat assistant, and offers pharmacy services. This application serves both patients seeking medical guidance and doctors managing their practice.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
